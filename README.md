@@ -1,65 +1,93 @@
 # 👋 Hi, I’m Tom Delahaye
 
-I am a Master’s student (M1) specializing in **Data Science** and **Artificial Intelligence** at **ESILV**, currently pursuing a **Research Track** with a project centered on **Unsupervised Deep Learning for Information Retrieval of Long Documents**. My passion lies in data analysis, machine learning, and innovation, with a focus on real-world applications.
+I am a **Master 2 Student** in **Data Science & Artificial Intelligence** at **ESILV** (Engineering School), currently pursuing a **Double Degree in Management** with **EMLV**.
 
+🚀 **Current Status:**
+- **Focus:** Passionate about **Generative AI**, **Agentic Systems**, and **Cloud Architectures** (GCP).
+- **Goal:** Looking for an **End-of-Studies Internship (6 months)** starting **February 2026**.
 
-## 🛠️ Skills
+---
 
-### Programming & Tools
-- **Programming Languages**: Python, SQL, C#, R
-- **Data Analysis**: Expert in Pandas, NumPy, and Scikit-learn
-- **Machine Learning**: Hands-on experience with algorithms such as Logistic Regression, K-Nearest Neighbors (KNN), Support Vector Machines (SVM), Random Forest, and Gradient Boosting (e.g., XGBoost)
-- **Data Visualization**: Proficient with Matplotlib, Seaborn, and Sweetviz
+## 🛠️ Technical Skills
 
-### Deep Learning
-- **Frameworks**: TensorFlow, PyTorch
-- **Architectures**: Convolutional Neural Networks (CNNs), Recurrent Neural Networks (RNNs), Transformer models (BERT, GPT)
+### 🤖 Generative AI & NLP
+- **Agentic Systems**: Multi-Agent Architectures (ADK, MCP), Orchestration, LangChain.
+- **RAG Pipelines**: Advanced retrieval (Hybrid Search, BM25 + Embeddings), Vector Databases (**ChromaDB, FAISS, pgvector**).
+- **Tools**: OpenAI API, EasyOCR for document digitization.
 
-### LLM (Large Language Models)
-- **Pipeline Development**: Built LLM workflows with **LangChain** for task orchestration
-- **Tools**: Integrated OpenAI API, Chroma, and FAISS for efficient document retrieval
-- **Applications**: Developed intelligent chatbots, document analysis systems, and incorporated tools like **EasyOCR** for text extraction
+### ☁️ Cloud & DevOps
+- **Google Cloud Platform (GCP)**: Cloud Run (Serverless), Cloud SQL (PostgreSQL).
+- **Deployment**: Docker, CI/CD pipelines.
 
+### 🧠 Machine Learning & Data Science
+- **Deep Learning**: PyTorch, TensorFlow/Keras (CNN, RNN, Transformers).
+- **Machine Learning**: XGBoost, LightGBM, Scikit-learn, Logistic Regression, Random Forest.
+- **Data Engineering**: Pandas, NumPy, MongoDB, Elasticsearch.
 
-## 📚 Recent Projects
+### 💻 Application Development
+- **Languages**: Python, SQL, C#, TypeScript.
+- **Stack**: **FastAPI** (Backend), React (Frontend).
 
-### 1. **Assistant Chatbot**
-- Designed and implemented a chatbot to answer HR and social rights questions.
-- Leveraged **GPT-based LLMs** using the **OpenAI API** for contextual responses.
-- Built a document retrieval system with **Chroma embeddings** and **FAISS** for enhanced search capabilities.
-- Integrated **EasyOCR** for image text extraction and processed multiple document types efficiently.
-- **Key Features**:
-  - Smart document understanding for accurate answers.
-  - Streamlined workflows for multi-step user queries with **LangChain**.
+---
 
-### 2. **Fraud Detection System**
-- Developed a machine learning model to identify fraudulent transactions.
-- Tackled data imbalance using **SMOTE**, achieving accurate predictions with logistic regression, SVM, and KNN.
-- Focused on real-world scalability and explainability.
+## 💼 Professional Experience
 
-### 3. **Movie Recommendation System**
-- Built a collaborative filtering system using **KNN** and **SVD** to predict user preferences.
-- Addressed missing ratings with advanced imputation methods (Mean, KNN, and Supercharged KNN).
-- Delivered tailored movie recommendations based on past user activity.
+### **AI Engineer Intern | SIPLEC - E.Leclerc**
+*Ivry-sur-Seine, France | May 2025 – Sept 2025*
 
-### 4. **Biscuit Optimization**
-- Developed an optimization algorithm to maximize production profit and minimize material waste in a biscuit manufacturing process.
-- Utilized **Genetic Algorithms** to efficiently explore the solution space and optimize placement strategies.
-- Implemented **Constraint Satisfaction Problem (CSP)** techniques to handle production constraints like dimensions and defects.
-- Delivered a Python-based solution for scalable manufacturing optimization.
+Initiated the AI roadmap for the SIPLEC entity by developing automation solutions and intelligent data exploitation tools.
+- **Multi-Agent RAG Chatbot**: Designed a documentary chatbot using a **multi-agent architecture** (ADK, MCP) deployed serverless on **Google Cloud Run** with Cloud SQL (pgvector).
+- **Tender Analysis Agent**: Created an AI agent to extract, synthesize, and visualize data from tender offers.
+- **Automation**: Developed a **Jira/Confluence API** to automate deployment management and a system for RH data validation (Jenji).
+- **Stack**: Python, FastAPI, React, TypeScript, GCP, Docker.
 
-### 5. **TransConnect Management System**
-- Developed an all-in-one management application in **C#** for a transportation company.
-- Included features such as:
-  - **Route optimization** using Dijkstra's algorithm.
-  - **Employee, client, and vehicle management**.
-  - Visualization of organizational data using **n-ary trees**.
+---
 
+## 📚 Recent AI Projects
+
+### 🏆 **GCPU Hackathon Finalist: Educational AI Agents**
+*Google Cloud Hackathon - AI for Impact | Oct 2025*
+- **Goal**: Automatically generate courses and exercises for student revision.
+- **Solution**: Built a **multi-agent system** where specialized agents (Course Agent, Exercise Agent) are orchestrated by a central brain to produce personalized content.
+- **Tech**: Python, FastAPI, PostgreSQL (Cloud SQL), Cloud Run, ADK, MCP.
+
+### 🔎 **CV Recommendation System (FinDiT Consulting)**
+*Sept 2025 – Jan 2026*
+- **Goal**: Match candidate profiles against specific tender requirements automatically.
+- **Solution**: Implemented a **Hybrid Search Pipeline** (BM25 + Vector Embeddings) using **Elasticsearch** and **MongoDB** to rank profiles by relevance.
+- **Tech**: Python, FastAPI, MongoDB, Elasticsearch.
+
+### 📄 **Advanced RAG Chatbot**
+*Oct 2024 – Jan 2025*
+- **Goal**: Enable semantic search and understanding within long, complex documents.
+- **Solution**: Developed a pipeline integrating **EasyOCR** for text extraction, **FAISS/ChromaDB** for vector storage, and **LangChain** for context management.
+- **Tech**: Python, LangChain, OpenAI API, FAISS.
+
+### 💳 **Fraud Detection System**
+*Academic Project | Oct 2024 – Dec 2024*
+- **Goal**: Detect fraudulent transactions in a 1-million-row dataset.
+- **Solution**: Built a full ML pipeline including preprocessing and **SMOTE** for class imbalance. Compared and optimized models (Logistic Regression, KNN, XGBoost) via **Optuna**.
+- **Result**: Achieved an **F2-score of 0.9998**.
+
+---
+
+## 🧩 Algorithmic & Software Engineering
+
+### **Biscuit Factory Optimization**
+- **Optimization**: Maximized profit and minimized waste using **Genetic Algorithms** and Constraint Satisfaction Problems (CSP) in Python.
+
+### **TransConnect Management System**
+- **Application Dev**: Developed a full **C#** application for transport management, including **Dijkstra’s algorithm** for route optimization and n-ary trees for data visualization.
+
+### **Movie Recommendation System**
+- **ML Basics**: Built a collaborative filtering system using **KNN** and **SVD** to predict user preferences, addressing missing ratings with advanced imputation methods.
+
+---
 
 ## 📫 Get in Touch
 
-- **LinkedIn**: [Tom Delahaye](https://www.linkedin.com/in/tom-delahaye)
-- **GitHub**: [Tom-dlhy](https://github.com/Tom-dlhy)
-- **Email**: delahaye.tom@icloud.com
+I am always open to discussing **Agentic AI**, **Cloud Architecture**, or **Data Science** challenges.
 
-Feel free to connect with me for discussions about projects, collaborations, or ideas in the fields of **data science** and **artificial intelligence**!
+- **LinkedIn**: [Tom Delahaye](https://www.linkedin.com/in/tom-delahaye4)
+- **Portfolio**: [github.com/Tom-dlhy](https://github.com/Tom-dlhy)
+- **Email**: delahaye.tom@icloud.com
