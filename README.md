@@ -12,7 +12,7 @@ Je m'intéresse particulièrement à l'**IA générative, aux systèmes agentiqu
 
 ## Expériences
 
-### Data Science & IA Générative — AVISIA / AAA DATA
+### Data Science & AI Engineer — AVISIA / AAA DATA
 
 Travail sur différents projets de Data Science et d'IA générative appliqués au secteur de la donnée automobile.
 
