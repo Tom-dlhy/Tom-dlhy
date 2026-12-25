@@ -1,175 +1,68 @@
-# Tom Delahaye
+<a href="https://tom-delahaye.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/banniere-dark.svg"><img src="images/banniere-light.svg" alt="Tom Delahaye, ingénieur data &amp; IA freelance" width="100%"></picture></a>
 
-**Data & AI Engineer | IA Générative, Systèmes Agentiques, Machine Learning & Cloud**
+Je conçois des agents, des assistants documentaires et des modèles de scoring, de la préparation des données jusqu’à l’interface. Freelance à Paris, je suis à l’écoute de nouvelles missions.
 
-Ingénieur spécialisé en **Data Science et Intelligence Artificielle**, diplômé de l'ESILV avec un double diplôme en Management à l'EMLV.
+<a href="https://tom-delahaye.pages.dev/#projets"><img src="images/bouton-projets.svg" alt="Essayer mes projets" height="48"></a>&nbsp;&nbsp;<a href="mailto:delahaye.tom@icloud.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/bouton-mission-dark.svg"><img src="images/bouton-mission-light.svg" alt="Me proposer une mission" height="48"></picture></a>
 
-Je conçois des solutions d'IA allant de l'expérimentation jusqu'à la mise en œuvre d'applications complètes : modèles de Machine Learning, pipelines RAG, architectures multi-agents, APIs, traitements de données et applications déployées dans le cloud.
+## Ce que je peux faire pour vous
 
-Je m'intéresse particulièrement à l'**IA générative, aux systèmes agentiques et à l'AI Engineering**, avec une attention particulière portée à la conception de solutions fiables répondant à des problématiques métier concrètes.
-
----
-
-## Expériences
-
-### Data Science & AI Engineer — AVISIA / AAA DATA
-
-Travail sur différents projets de Data Science et d'IA générative appliqués au secteur de la donnée automobile.
-
-Principaux sujets :
-
-* refonte de modèles de scoring prédictif avec **LightGBM, Optuna et Snowflake ML** ;
-* conception et évaluation de pipelines de Machine Learning avec validation temporelle et métriques de ranking ;
-* développement de workflows d'IA générative avec **AWS Bedrock** ;
-* automatisation de processus de génération et d'analyse de documents métier ;
-* développement d'applications Data/IA avec **FastAPI, React et TypeScript** ;
-* étude de la valeur opérationnelle des systèmes d'IA générative selon plusieurs dimensions : fiabilité, adoption, effort humain et scalabilité.
-
-### AI Engineer — SIPLEC / E.Leclerc
-
-Conception de solutions d'IA et d'automatisation destinées à différents besoins métier internes.
-
-Principaux projets :
-
-* développement d'un assistant documentaire combinant ingestion, recherche vectorielle, RAG et backend agentique ;
-* conception d'un agent IA pour l'analyse de dossiers d'appels d'offres ;
-* développement d'APIs pour l'enrichissement et la standardisation de workflows Jira ;
-* automatisation de contrôles de qualité des données.
-
-Cette expérience m'a notamment permis de travailler sur le **NLP, le traitement de documents multi-formats, les embeddings, le RAG, ADK, MCP, FastAPI, React, Cloud Run et Cloud SQL**.
-
----
+- **Agents et assistants documentaires** : interroger vos documents avec les sources, analyser des dossiers longs, relier un assistant à vos outils internes. Avec Google ADK, MCP, Gemini ou AWS Bedrock.
+- **Scoring et recommandation** : construire ou refondre un modèle, le mesurer correctement et suivre sa stabilité. Avec LightGBM, XGBoost, Optuna, SHAP et Snowflake.
+- **Applications complètes** : une API, une interface web et leur déploiement. Avec FastAPI, React, TypeScript, PostgreSQL, Docker et Google Cloud.
 
 ## Projets
 
-### Pixia — Assistant d'apprentissage multi-agents
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/pixia-dark.svg"><img src="images/pixia-light.svg" alt="" align="right" height="46"></picture>
 
-[Backend](https://github.com/Tom-dlhy/Pixia-Backend) · [Frontend](https://github.com/Tom-dlhy/Pixia-Frontend)
+### Pixia, copilote de révision multi-agents
 
-Plateforme éducative multi-agents développée dans le cadre du **Google Cloud GCPU AI for Impact Hackathon**, dont le projet a atteint la finale.
+L’étudiant écrit une phrase, un orchestrateur la confie à l’un des six agents spécialisés, qui génère un cours, des schémas ou des exercices. Projet d’équipe, parmi les 11 finalistes du hackathon Google Cloud AI for Impact 2025.
 
-Pixia repose sur un orchestrateur central coordonnant plusieurs agents spécialisés capables de générer des cours, exercices, évaluations et parcours pédagogiques complets.
+[Backend](https://github.com/Tom-dlhy/Pixia-Backend), [frontend](https://github.com/Tom-dlhy/Pixia-Frontend) et [vidéo](https://youtu.be/DErVX9jl2-I). Google ADK, Gemini, MCP, FastAPI, React, Cloud Run.
 
-La plateforme combine sorties LLM structurées, gestion persistante des sessions, copilotes contextuels, traitement de documents et intégration d'outils externes via MCP.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/recommandation-dark.svg"><img src="images/recommandation-light.svg" alt="" align="right" height="46"></picture>
 
-**Technologies :** Python, FastAPI, Google ADK, Gemini, MCP, PostgreSQL, SQLAlchemy, React, TypeScript, TanStack, Cloud SQL, Cloud Run
+### Moteur de recommandation
 
----
+Quelques films aimés suffisent pour en conseiller d’autres, et le modèle explique chaque conseil. Testé sur 10 000 personnes qu’il n’a jamais vues, il retrouve 40 % des films cachés dans ses 20 premiers conseils, contre 16 % en conseillant les plus populaires. Une seule formule, dérivée d’EASE, sans réseau de neurones.
 
-### Local LLM Consensus Engine
+[Code](https://github.com/Tom-dlhy/Movie-Recommendation-System). Python, NumPy, SciPy, Pandas, MovieLens 32M.
 
-[GitHub](https://github.com/Tom-dlhy/local-llm-consensus-engine)
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/consensus-dark.svg"><img src="images/consensus-light.svg" alt="" align="right" height="46"></picture>
 
-Système d'IA distribué permettant à plusieurs LLM exécutés localement de répondre indépendamment à une même question, d'évaluer leurs réponses respectives puis de contribuer à une synthèse finale produite par un modèle Chairman.
+### Local LLM Consensus
 
-L'application supporte une exécution locale ou distribuée grâce à une architecture **Master/Worker**, permettant notamment de déporter l'inférence des modèles sur une machine dédiée via Ollama.
+Plusieurs petits modèles répondent à la même question, notent les réponses des autres, puis un modèle arbitre rédige la synthèse. Tout tourne en local, sur une ou deux machines.
 
-**Technologies :** Python, FastAPI, Ollama, Pydantic, HTTPX, React, TypeScript, TanStack, Vite
+[Code](https://github.com/Tom-dlhy/local-llm-consensus-engine). Ollama, FastAPI, Pydantic, React.
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/vocal-dark.svg"><img src="images/vocal-light.svg" alt="" align="right" height="46"></picture>
 
-### Higgs Boson Hybrid Learning
+### Réceptionniste vocal
 
-[GitHub](https://github.com/Tom-dlhy/higgs-boson-hybrid-learning)
+Un agent à qui l’on parle, et qui répond à voix haute. Il réserve une table ou prend une commande, et se tait dès qu’on lui coupe la parole. Projet d’équipe.
 
-Projet de Machine Learning avancé combinant **programmation génétique, Active Learning et Ensemble Learning** pour la classification de signaux liés au boson de Higgs.
+[Backend](https://github.com/GabrielCarlotti/llm_genai_project) et [frontend](https://github.com/PierreB33/llm_and_genai_front). Gemini Live, Google ADK, WebSocket, FastAPI, PostgreSQL, React.
 
-Le projet explore différentes stratégies de sélection d'échantillons basées sur l'incertitude et la diversité, des classifieurs évolutionnaires ainsi que plusieurs méthodes de vote, tout en comparant les performances et le coût computationnel des différentes approches.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/decoupe-dark.svg"><img src="images/decoupe-light.svg" alt="" align="right" height="46"></picture>
 
-**Technologies :** Python, DEAP, Scikit-learn, NumPy, Pandas, Active Learning, K-Means, Ensemble Learning
+### Optimisation de découpe
 
----
+Découper une matière pleine de défauts en perdant le moins de valeur possible. Ici, c’est une pâte à biscuits : la programmation dynamique et OR-Tools trouvent toutes les deux l’optimum.
 
-### Advanced Document RAG Chatbot
+[Code](https://github.com/Tom-dlhy/Biscuit-Optimization). Python, OR-Tools, NumPy.
 
-[GitHub](https://github.com/Tom-dlhy/ChatBot-Project)
+### Et aussi
 
-Assistant documentaire capable d'ingérer plusieurs formats de fichiers, d'en extraire et segmenter le contenu, puis d'identifier les passages sémantiquement pertinents afin de générer des réponses contextualisées.
+- **Sur le portfolio**, trois démos dont le code n’est pas public : [matching de CV, assistant d’entreprise et analyse d’appels d’offres](https://tom-delahaye.pages.dev/#projets).
+- **Sur GitHub** : [boson de Higgs](https://github.com/Tom-dlhy/higgs-boson-hybrid-learning) (programmation génétique et active learning), [détection de fraude](https://github.com/Tom-dlhy/Fraud-Detection-in-Digital-Transactions) sur un million de transactions et [questions sur ses documents](https://github.com/Tom-dlhy/ChatBot-Project) (RAG).
 
-Le pipeline combine traitement documentaire, embeddings, recherche vectorielle et mémoire conversationnelle dans une architecture **Retrieval-Augmented Generation**.
+## Parcours
 
-**Technologies :** Python, LangChain, OpenAI, GPT-4o, ChromaDB, PyMuPDF, EasyOCR, Pandas, NumPy
+- **AAA DATA, avec AVISIA**, stage de fin d’études, de février à juillet 2026. Refonte de trois scores prédictifs avec LightGBM sur Snowflake, génération de rapports avec AWS Bedrock, outils d’analyse en React et FastAPI.
+- **SIPLEC, groupe E.Leclerc**, stage, de mai à septembre 2025. Chatbot documentaire (RAG) déployé sur Cloud Run et agent d’analyse d’appels d’offres.
+- **ESILV et EMLV**, de 2021 à 2026. Double diplôme ingénieur-manager, majeure data et intelligence artificielle, parcours recherche.
 
----
+## Une mission en data & IA ?
 
-### Fraud Detection System
-
-[GitHub](https://github.com/Tom-dlhy/Fraud-Detection-in-Digital-Transactions)
-
-Pipeline de Machine Learning et Deep Learning développé sur un dataset comprenant **1 million de transactions numériques**.
-
-Le projet compare différentes approches de classification : modèles classiques, arbres boostés, stacking et réseaux de neurones. Une attention particulière est portée au déséquilibre des classes, à l'optimisation des hyperparamètres et à l'évaluation orientée vers la détection des fraudes.
-
-La meilleure architecture testée atteint un **F2-score d'environ 0,9998 sur le dataset du projet**.
-
-**Technologies :** Python, Scikit-learn, XGBoost, TensorFlow, Keras, Optuna, SMOTE, Pandas, NumPy
-
----
-
-### Movie Recommendation System
-
-[GitHub](https://github.com/Tom-dlhy/Movie-Recommendation-System)
-
-Moteur de recommandation basé sur le **Collaborative Filtering**, développé à partir du dataset MovieLens 100K contenant 100 000 évaluations de films.
-
-Le projet compare différentes stratégies d'imputation des notes manquantes avant d'utiliser la **Singular Value Decomposition (SVD)** afin d'apprendre des représentations latentes des utilisateurs et des films et de produire des recommandations personnalisées.
-
-**Technologies :** Python, Pandas, NumPy, Scikit-learn, KNN, SVD, Collaborative Filtering
-
----
-
-### Biscuit Optimization
-
-[GitHub](https://github.com/Tom-dlhy/Biscuit-Optimization)
-
-Projet d'optimisation combinatoire visant à maximiser la rentabilité d'une chaîne de production en déterminant le placement optimal de différents biscuits sur une bande de pâte contenant plusieurs types de défauts.
-
-Différentes méthodes sont implémentées et comparées : **algorithmes génétiques, heuristiques gloutonnes, programmation par contraintes et programmation dynamique**.
-
-**Technologies :** Python, Google OR-Tools, NumPy, Genetic Algorithms, CSP, Dynamic Programming, Greedy Search
-
----
-
-## Compétences techniques
-
-### Intelligence Artificielle & IA Générative
-
-`LLMs` `RAG` `Agentic AI` `Multi-Agent Systems` `Google ADK` `MCP` `AWS Bedrock` `Gemini` `OpenAI` `Ollama`
-
-### Machine Learning
-
-`Scikit-learn` `LightGBM` `XGBoost` `Optuna` `SHAP` `TensorFlow` `PyTorch` `Ensemble Learning` `Active Learning`
-
-### Backend & Data
-
-`Python` `FastAPI` `SQL` `PostgreSQL` `Snowflake` `Pandas` `NumPy` `SQLAlchemy`
-
-### Frontend
-
-`React` `TypeScript` `TanStack` `Vite` `Tailwind CSS`
-
-### Cloud & Engineering
-
-`Google Cloud` `Cloud Run` `Cloud SQL` `AWS` `Docker` `Git` `GitHub`
-
----
-
-## Domaines d'intérêt
-
-Je m'intéresse particulièrement à :
-
-* l'IA générative et aux applications basées sur les LLMs ;
-* aux architectures agentiques et multi-agents ;
-* au Retrieval-Augmented Generation ;
-* au Machine Learning et à l'évaluation de modèles ;
-* à l'automatisation de workflows par l'IA ;
-* au développement backend pour les applications d'IA ;
-* au déploiement cloud et à l'industrialisation de systèmes d'IA.
-
----
-
-## Contact
-
-**LinkedIn :** [linkedin.com/in/tom-delahaye4](https://www.linkedin.com/in/tom-delahaye4/)
-**GitHub :** [github.com/Tom-dlhy](https://github.com/Tom-dlhy)
-**Email :** [delahaye.tom@icloud.com](mailto:delahaye.tom@icloud.com)
+Écrivez-moi à [delahaye.tom@icloud.com](mailto:delahaye.tom@icloud.com) ou sur [LinkedIn](https://www.linkedin.com/in/tom-delahaye4/).
